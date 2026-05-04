@@ -16,6 +16,9 @@ dist-ssr
 .env
 .env.local
 
+# Generated training data (too large for GitHub)
+public/data/training_snapshots.json
+
 # Editor directories and files
 .vscode/*
 !.vscode/extensions.json
