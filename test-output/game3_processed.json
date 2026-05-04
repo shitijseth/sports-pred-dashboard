@@ -1,0 +1,408 @@
+{
+  "gameId": "401705093",
+  "teams": "NO @ PHI",
+  "finalScore": "123 - 115",
+  "minuteByMinute": [
+    {
+      "minute": 1,
+      "points": 0
+    },
+    {
+      "minute": 2,
+      "points": 0
+    },
+    {
+      "minute": 3,
+      "points": 6
+    },
+    {
+      "minute": 4,
+      "points": 2
+    },
+    {
+      "minute": 5,
+      "points": 7
+    },
+    {
+      "minute": 6,
+      "points": 7
+    },
+    {
+      "minute": 7,
+      "points": 2
+    },
+    {
+      "minute": 8,
+      "points": 2
+    },
+    {
+      "minute": 9,
+      "points": 11
+    },
+    {
+      "minute": 10,
+      "points": 5
+    },
+    {
+      "minute": 11,
+      "points": 8
+    },
+    {
+      "minute": 12,
+      "points": 0
+    },
+    {
+      "minute": 13,
+      "points": 3
+    },
+    {
+      "minute": 14,
+      "points": 0
+    },
+    {
+      "minute": 15,
+      "points": 4
+    },
+    {
+      "minute": 16,
+      "points": 4
+    },
+    {
+      "minute": 17,
+      "points": 1
+    },
+    {
+      "minute": 18,
+      "points": 6
+    },
+    {
+      "minute": 19,
+      "points": 9
+    },
+    {
+      "minute": 20,
+      "points": 1
+    },
+    {
+      "minute": 21,
+      "points": 6
+    },
+    {
+      "minute": 22,
+      "points": 3
+    },
+    {
+      "minute": 23,
+      "points": 6
+    },
+    {
+      "minute": 24,
+      "points": 0
+    },
+    {
+      "minute": 25,
+      "points": 6
+    },
+    {
+      "minute": 26,
+      "points": 7
+    },
+    {
+      "minute": 27,
+      "points": 8
+    },
+    {
+      "minute": 28,
+      "points": 3
+    },
+    {
+      "minute": 29,
+      "points": 4
+    },
+    {
+      "minute": 30,
+      "points": 6
+    },
+    {
+      "minute": 31,
+      "points": 0
+    },
+    {
+      "minute": 32,
+      "points": 4
+    },
+    {
+      "minute": 33,
+      "points": 7
+    },
+    {
+      "minute": 34,
+      "points": 3
+    },
+    {
+      "minute": 35,
+      "points": 7
+    },
+    {
+      "minute": 36,
+      "points": 0
+    },
+    {
+      "minute": 37,
+      "points": 0
+    },
+    {
+      "minute": 38,
+      "points": 10
+    },
+    {
+      "minute": 39,
+      "points": 6
+    },
+    {
+      "minute": 40,
+      "points": 5
+    },
+    {
+      "minute": 41,
+      "points": 7
+    },
+    {
+      "minute": 42,
+      "points": 9
+    },
+    {
+      "minute": 43,
+      "points": 5
+    },
+    {
+      "minute": 44,
+      "points": 4
+    },
+    {
+      "minute": 45,
+      "points": 6
+    },
+    {
+      "minute": 46,
+      "points": 7
+    },
+    {
+      "minute": 47,
+      "points": 5
+    },
+    {
+      "minute": 48,
+      "points": 0
+    }
+  ],
+  "scoringPlays": [
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:56",
+      "scoreValue": 2,
+      "text": "Paul George makes two point shot",
+      "type": "Running Layup Shot",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:41",
+      "scoreValue": 2,
+      "text": "Yves Missi makes alley oop dunk shot (Dejounte Murray assists)",
+      "type": "Alley Oop Dunk Shot",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:08",
+      "scoreValue": 2,
+      "text": "Dejounte Murray makes 1-foot two point shot (CJ McCollum assists)",
+      "type": "Driving Finger Roll Layup",
+      "homeScore": 2,
+      "awayScore": 4
+    },
+    {
+      "minute": 4,
+      "period": 1,
+      "clock": "8:42",
+      "scoreValue": 2,
+      "text": "CJ McCollum makes 1-foot two point shot (Javonte Green assists)",
+      "type": "Driving Floating Bank Jump Shot",
+      "homeScore": 2,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "8:00",
+      "scoreValue": 3,
+      "text": "Caleb Martin makes 23-foot three point jumper (Tyrese Maxey assists)",
+      "type": "Jump Shot",
+      "homeScore": 5,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:37",
+      "scoreValue": 2,
+      "text": "Tyrese Maxey makes 18-foot step back jumpshot (Paul George assists)",
+      "type": "Step Back Jump Shot",
+      "homeScore": 7,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:17",
+      "scoreValue": 2,
+      "text": "Tyrese Maxey makes 1-foot dunk",
+      "type": "Running Dunk Shot",
+      "homeScore": 9,
+      "awayScore": 6
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:53",
+      "scoreValue": 2,
+      "text": "Tyrese Maxey makes 14-foot pullup jump shot",
+      "type": "Pullup Jump Shot",
+      "homeScore": 11,
+      "awayScore": 6
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:39",
+      "scoreValue": 1,
+      "text": "CJ McCollum makes free throw 1 of 3",
+      "type": "Free Throw - 1 of 3",
+      "homeScore": 11,
+      "awayScore": 7
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:39",
+      "scoreValue": 1,
+      "text": "CJ McCollum makes free throw 2 of 3",
+      "type": "Free Throw - 2 of 3",
+      "homeScore": 11,
+      "awayScore": 8
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:39",
+      "scoreValue": 1,
+      "text": "CJ McCollum makes free throw 3 of 3",
+      "type": "Free Throw - 3 of 3",
+      "homeScore": 11,
+      "awayScore": 9
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:13",
+      "scoreValue": 2,
+      "text": "CJ McCollum makes 8-foot driving floating jump shot (Dejounte Murray assists)",
+      "type": "Driving Floating Jump Shot",
+      "homeScore": 11,
+      "awayScore": 11
+    },
+    {
+      "minute": 7,
+      "period": 1,
+      "clock": "5:12",
+      "scoreValue": 1,
+      "text": "Javonte Green makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 11,
+      "awayScore": 12
+    },
+    {
+      "minute": 7,
+      "period": 1,
+      "clock": "5:12",
+      "scoreValue": 1,
+      "text": "Javonte Green makes free throw 2 of 2",
+      "type": "Free Throw - 2 of 2",
+      "homeScore": 11,
+      "awayScore": 13
+    },
+    {
+      "minute": 8,
+      "period": 1,
+      "clock": "4:20",
+      "scoreValue": 2,
+      "text": "Guerschon Yabusele makes 1-foot driving dunk (Tyrese Maxey assists)",
+      "type": "Driving Dunk Shot",
+      "homeScore": 13,
+      "awayScore": 13
+    },
+    {
+      "minute": 9,
+      "period": 1,
+      "clock": "3:44",
+      "scoreValue": 3,
+      "text": "CJ McCollum makes 26-foot three point shot (Jeremiah Robinson-Earl assists)",
+      "type": "Running Jump Shot",
+      "homeScore": 13,
+      "awayScore": 16
+    },
+    {
+      "minute": 9,
+      "period": 1,
+      "clock": "3:19",
+      "scoreValue": 3,
+      "text": "Kelly Oubre Jr. makes 23-foot three point jumper (Tyrese Maxey assists)",
+      "type": "Jump Shot",
+      "homeScore": 16,
+      "awayScore": 16
+    },
+    {
+      "minute": 9,
+      "period": 1,
+      "clock": "3:05",
+      "scoreValue": 2,
+      "text": "Kelly Oubre Jr. makes 1-foot dunk",
+      "type": "Running Reverse Dunk Shot",
+      "homeScore": 18,
+      "awayScore": 16
+    },
+    {
+      "minute": 10,
+      "period": 1,
+      "clock": "2:37",
+      "scoreValue": 3,
+      "text": "CJ McCollum makes 26-foot three point step back jumpshot (Jose Alvarado assists)",
+      "type": "Step Back Jump Shot",
+      "homeScore": 18,
+      "awayScore": 19
+    },
+    {
+      "minute": 10,
+      "period": 1,
+      "clock": "2:13",
+      "scoreValue": 1,
+      "text": "Tyrese Maxey makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 19,
+      "awayScore": 19
+    }
+  ],
+  "summary": {
+    "totalPlays": 471,
+    "scoringPlays": 120,
+    "minutesWithData": 39,
+    "totalPointsTracked": 212,
+    "expectedTotal": 238
+  }
+}

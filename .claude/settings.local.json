@@ -1,0 +1,27 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install:*)",
+      "Bash(npm run dev:*)",
+      "Bash(for pid in 17640 17508 16808 12908 7964 11252)",
+      "Bash(do taskkill //PID $pid //F)",
+      "Bash(done)",
+      "Bash(netstat:*)",
+      "Bash(findstr:*)",
+      "Bash(timeout /t 3)",
+      "Bash(del .env .env.example)",
+      "Bash(move test-playbyplay.js test-playbyplay.cjs)",
+      "Bash(node test-playbyplay.cjs:*)",
+      "Bash(node test-playbyplay-detailed.cjs:*)",
+      "Bash(node test-historical-coverage.cjs:*)",
+      "Bash(npm run build:*)",
+      "Bash(npx tsc:*)",
+      "Bash(npx vite build:*)",
+      "Bash(cmd /c \"TASKKILL /PID 16688 /F 2>&1\")",
+      "Bash(cd \"C:/Users/shiti/Downloads/nba_dashboard\" && python -u scripts/train_xgboost.py 2>&1)",
+      "Bash(python:*)"
+    ],
+    "deny": [],
+    "ask": []
+  }
+}

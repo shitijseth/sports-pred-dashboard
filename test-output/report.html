@@ -1,0 +1,1092 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+  <meta charset="UTF-8">
+  <title>Play-by-Play Test Results</title>
+  <style>
+    body {
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', sans-serif;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 20px;
+      background: #0a0e1a;
+      color: #f3f4f6;
+    }
+    h1 { color: #5b8def; }
+    h2 { color: #8b5cf6; border-bottom: 2px solid #1f2937; padding-bottom: 10px; }
+    .game-card {
+      background: #0f1419;
+      border: 1px solid #1f2937;
+      border-radius: 12px;
+      padding: 20px;
+      margin: 20px 0;
+    }
+    .chart {
+      margin: 20px 0;
+      background: #1a1f2e;
+      padding: 15px;
+      border-radius: 8px;
+    }
+    .bar-container {
+      display: flex;
+      align-items: center;
+      margin: 4px 0;
+      font-size: 12px;
+      font-family: monospace;
+    }
+    .bar-label {
+      width: 60px;
+      color: #9ca3af;
+    }
+    .bar {
+      height: 20px;
+      background: linear-gradient(90deg, #5b8def, #8b5cf6);
+      border-radius: 4px;
+      margin-right: 10px;
+      transition: all 0.3s;
+    }
+    .bar:hover {
+      opacity: 0.8;
+    }
+    .stats {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+      gap: 15px;
+      margin: 20px 0;
+    }
+    .stat-card {
+      background: #1a1f2e;
+      padding: 15px;
+      border-radius: 8px;
+      border: 1px solid #1f2937;
+    }
+    .stat-label {
+      font-size: 12px;
+      color: #9ca3af;
+      text-transform: uppercase;
+      letter-spacing: 1px;
+    }
+    .stat-value {
+      font-size: 24px;
+      font-weight: bold;
+      color: #5b8def;
+      margin-top: 5px;
+    }
+    .success { color: #10b981; }
+    .warning { color: #f59e0b; }
+    code {
+      background: #1a1f2e;
+      padding: 2px 6px;
+      border-radius: 4px;
+      font-size: 13px;
+    }
+  </style>
+</head>
+<body>
+  <h1>🏀 NBA Play-by-Play API Test Results</h1>
+
+  <div class="stats">
+    <div class="stat-card">
+      <div class="stat-label">Games Tested</div>
+      <div class="stat-value">3</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Success Rate</div>
+      <div class="stat-value success">3/3</div>
+    </div>
+    <div class="stat-card">
+      <div class="stat-label">Avg Accuracy</div>
+      <div class="stat-value">90.8%</div>
+    </div>
+  </div>
+
+  
+    <div class="game-card">
+      <h2>Game 1: GS @ IND</h2>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-label">Game ID</div>
+          <div class="stat-value" style="font-size: 16px;">401705091</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Plays Processed</div>
+          <div class="stat-value">448</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Points Tracked</div>
+          <div class="stat-value">191/204</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Accuracy</div>
+          <div class="stat-value success">93.6%</div>
+        </div>
+      </div>
+
+      
+        <div class="chart">
+          <h3>Minute-by-Minute Scoring</h3>
+          
+              <div class="bar-container">
+                <span class="bar-label">Q1 M01</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M02</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M03</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M04</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M05</span>
+                <div class="bar" style="width: 90%;" title="9 points"></div>
+                <span>9 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M06</span>
+                <div class="bar" style="width: 70%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M07</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M08</span>
+                <div class="bar" style="width: 70%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M09</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M10</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M11</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M12</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M13</span>
+                <div class="bar" style="width: 50%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M14</span>
+                <div class="bar" style="width: 30%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M15</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M16</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M17</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M18</span>
+                <div class="bar" style="width: 80%;" title="8 points"></div>
+                <span>8 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M19</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M20</span>
+                <div class="bar" style="width: 30%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M21</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M22</span>
+                <div class="bar" style="width: 60%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M23</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M24</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M25</span>
+                <div class="bar" style="width: 10%;" title="1 points"></div>
+                <span>1 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M26</span>
+                <div class="bar" style="width: 70%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M27</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M28</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M29</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M30</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M31</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M32</span>
+                <div class="bar" style="width: 60%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M33</span>
+                <div class="bar" style="width: 60%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M34</span>
+                <div class="bar" style="width: 100%;" title="10 points"></div>
+                <span>10 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M35</span>
+                <div class="bar" style="width: 70%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M36</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M37</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M38</span>
+                <div class="bar" style="width: 90%;" title="9 points"></div>
+                <span>9 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M39</span>
+                <div class="bar" style="width: 60%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M40</span>
+                <div class="bar" style="width: 60%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M41</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M42</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M43</span>
+                <div class="bar" style="width: 80%;" title="8 points"></div>
+                <span>8 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M44</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M45</span>
+                <div class="bar" style="width: 60%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M46</span>
+                <div class="bar" style="width: 40%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M47</span>
+                <div class="bar" style="width: 50%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M48</span>
+                <div class="bar" style="width: 20%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+        </div>
+      
+
+      <p><strong>Data Files:</strong></p>
+      <ul>
+        <li><code>game1_full.json</code> - Complete API response</li>
+        <li><code>game1_plays.json</code> - First 50 plays with details</li>
+        <li><code>game1_processed.json</code> - Processed minute-by-minute data</li>
+      </ul>
+    </div>
+  
+    <div class="game-card">
+      <h2>Game 2: MIL @ ORL</h2>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-label">Game ID</div>
+          <div class="stat-value" style="font-size: 16px;">401705092</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Plays Processed</div>
+          <div class="stat-value">471</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Points Tracked</div>
+          <div class="stat-value">193/215</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Accuracy</div>
+          <div class="stat-value warning">89.8%</div>
+        </div>
+      </div>
+
+      
+        <div class="chart">
+          <h3>Minute-by-Minute Scoring</h3>
+          
+              <div class="bar-container">
+                <span class="bar-label">Q1 M01</span>
+                <div class="bar" style="width: 33.33333333333333%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M02</span>
+                <div class="bar" style="width: 66.66666666666666%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M03</span>
+                <div class="bar" style="width: 55.55555555555556%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M04</span>
+                <div class="bar" style="width: 22.22222222222222%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M05</span>
+                <div class="bar" style="width: 88.88888888888889%;" title="8 points"></div>
+                <span>8 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M06</span>
+                <div class="bar" style="width: 88.88888888888889%;" title="8 points"></div>
+                <span>8 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M07</span>
+                <div class="bar" style="width: 22.22222222222222%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M08</span>
+                <div class="bar" style="width: 100%;" title="9 points"></div>
+                <span>9 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M09</span>
+                <div class="bar" style="width: 55.55555555555556%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M10</span>
+                <div class="bar" style="width: 22.22222222222222%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M11</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M12</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M13</span>
+                <div class="bar" style="width: 33.33333333333333%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M14</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M15</span>
+                <div class="bar" style="width: 22.22222222222222%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M16</span>
+                <div class="bar" style="width: 22.22222222222222%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M17</span>
+                <div class="bar" style="width: 33.33333333333333%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M18</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M19</span>
+                <div class="bar" style="width: 11.11111111111111%;" title="1 points"></div>
+                <span>1 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M20</span>
+                <div class="bar" style="width: 66.66666666666666%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M21</span>
+                <div class="bar" style="width: 33.33333333333333%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M22</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M23</span>
+                <div class="bar" style="width: 66.66666666666666%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M24</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M25</span>
+                <div class="bar" style="width: 33.33333333333333%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M26</span>
+                <div class="bar" style="width: 66.66666666666666%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M27</span>
+                <div class="bar" style="width: 77.77777777777779%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M28</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M29</span>
+                <div class="bar" style="width: 77.77777777777779%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M30</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M31</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M32</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M33</span>
+                <div class="bar" style="width: 77.77777777777779%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M34</span>
+                <div class="bar" style="width: 55.55555555555556%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M35</span>
+                <div class="bar" style="width: 66.66666666666666%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M36</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M37</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M38</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M39</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M40</span>
+                <div class="bar" style="width: 66.66666666666666%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M41</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M42</span>
+                <div class="bar" style="width: 33.33333333333333%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M43</span>
+                <div class="bar" style="width: 77.77777777777779%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M44</span>
+                <div class="bar" style="width: 100%;" title="9 points"></div>
+                <span>9 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M45</span>
+                <div class="bar" style="width: 44.44444444444444%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M46</span>
+                <div class="bar" style="width: 22.22222222222222%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M47</span>
+                <div class="bar" style="width: 55.55555555555556%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M48</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+        </div>
+      
+
+      <p><strong>Data Files:</strong></p>
+      <ul>
+        <li><code>game2_full.json</code> - Complete API response</li>
+        <li><code>game2_plays.json</code> - First 50 plays with details</li>
+        <li><code>game2_processed.json</code> - Processed minute-by-minute data</li>
+      </ul>
+    </div>
+  
+    <div class="game-card">
+      <h2>Game 3: NO @ PHI</h2>
+
+      <div class="stats">
+        <div class="stat-card">
+          <div class="stat-label">Game ID</div>
+          <div class="stat-value" style="font-size: 16px;">401705093</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Plays Processed</div>
+          <div class="stat-value">471</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Points Tracked</div>
+          <div class="stat-value">212/238</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-label">Accuracy</div>
+          <div class="stat-value warning">89.1%</div>
+        </div>
+      </div>
+
+      
+        <div class="chart">
+          <h3>Minute-by-Minute Scoring</h3>
+          
+              <div class="bar-container">
+                <span class="bar-label">Q1 M01</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M02</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M03</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M04</span>
+                <div class="bar" style="width: 18.181818181818183%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M05</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M06</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M07</span>
+                <div class="bar" style="width: 18.181818181818183%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M08</span>
+                <div class="bar" style="width: 18.181818181818183%;" title="2 points"></div>
+                <span>2 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M09</span>
+                <div class="bar" style="width: 100%;" title="11 points"></div>
+                <span>11 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M10</span>
+                <div class="bar" style="width: 45.45454545454545%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M11</span>
+                <div class="bar" style="width: 72.72727272727273%;" title="8 points"></div>
+                <span>8 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q1 M12</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M13</span>
+                <div class="bar" style="width: 27.27272727272727%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M14</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M15</span>
+                <div class="bar" style="width: 36.36363636363637%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M16</span>
+                <div class="bar" style="width: 36.36363636363637%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M17</span>
+                <div class="bar" style="width: 9.090909090909092%;" title="1 points"></div>
+                <span>1 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M18</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M19</span>
+                <div class="bar" style="width: 81.81818181818183%;" title="9 points"></div>
+                <span>9 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M20</span>
+                <div class="bar" style="width: 9.090909090909092%;" title="1 points"></div>
+                <span>1 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M21</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M22</span>
+                <div class="bar" style="width: 27.27272727272727%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M23</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q2 M24</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M25</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M26</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M27</span>
+                <div class="bar" style="width: 72.72727272727273%;" title="8 points"></div>
+                <span>8 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M28</span>
+                <div class="bar" style="width: 27.27272727272727%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M29</span>
+                <div class="bar" style="width: 36.36363636363637%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M30</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M31</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M32</span>
+                <div class="bar" style="width: 36.36363636363637%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M33</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M34</span>
+                <div class="bar" style="width: 27.27272727272727%;" title="3 points"></div>
+                <span>3 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M35</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q3 M36</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M37</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M38</span>
+                <div class="bar" style="width: 90.9090909090909%;" title="10 points"></div>
+                <span>10 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M39</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M40</span>
+                <div class="bar" style="width: 45.45454545454545%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M41</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M42</span>
+                <div class="bar" style="width: 81.81818181818183%;" title="9 points"></div>
+                <span>9 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M43</span>
+                <div class="bar" style="width: 45.45454545454545%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M44</span>
+                <div class="bar" style="width: 36.36363636363637%;" title="4 points"></div>
+                <span>4 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M45</span>
+                <div class="bar" style="width: 54.54545454545454%;" title="6 points"></div>
+                <span>6 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M46</span>
+                <div class="bar" style="width: 63.63636363636363%;" title="7 points"></div>
+                <span>7 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M47</span>
+                <div class="bar" style="width: 45.45454545454545%;" title="5 points"></div>
+                <span>5 pts</span>
+              </div>
+            
+              <div class="bar-container">
+                <span class="bar-label">Q4 M48</span>
+                <div class="bar" style="width: 0%;" title="0 points"></div>
+                <span>0 pts</span>
+              </div>
+            
+        </div>
+      
+
+      <p><strong>Data Files:</strong></p>
+      <ul>
+        <li><code>game3_full.json</code> - Complete API response</li>
+        <li><code>game3_plays.json</code> - First 50 plays with details</li>
+        <li><code>game3_processed.json</code> - Processed minute-by-minute data</li>
+      </ul>
+    </div>
+  
+
+  <div style="margin-top: 40px; padding: 20px; background: #1a1f2e; border-radius: 8px;">
+    <h2>💡 How to Use This Data</h2>
+    <ol>
+      <li>Check the JSON files in <code>test-output/</code> folder</li>
+      <li>Look at <code>*_plays.json</code> to see raw play structure</li>
+      <li>Look at <code>*_processed.json</code> to see aggregated minute-by-minute format</li>
+      <li>This format is what we'll use for the baseline calculation</li>
+    </ol>
+  </div>
+</body>
+</html>
+  

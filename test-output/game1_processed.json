@@ -1,0 +1,408 @@
+{
+  "gameId": "401705091",
+  "teams": "GS @ IND",
+  "finalScore": "96 - 108",
+  "minuteByMinute": [
+    {
+      "minute": 1,
+      "points": 2
+    },
+    {
+      "minute": 2,
+      "points": 2
+    },
+    {
+      "minute": 3,
+      "points": 4
+    },
+    {
+      "minute": 4,
+      "points": 4
+    },
+    {
+      "minute": 5,
+      "points": 9
+    },
+    {
+      "minute": 6,
+      "points": 7
+    },
+    {
+      "minute": 7,
+      "points": 2
+    },
+    {
+      "minute": 8,
+      "points": 7
+    },
+    {
+      "minute": 9,
+      "points": 4
+    },
+    {
+      "minute": 10,
+      "points": 2
+    },
+    {
+      "minute": 11,
+      "points": 4
+    },
+    {
+      "minute": 12,
+      "points": 0
+    },
+    {
+      "minute": 13,
+      "points": 5
+    },
+    {
+      "minute": 14,
+      "points": 3
+    },
+    {
+      "minute": 15,
+      "points": 0
+    },
+    {
+      "minute": 16,
+      "points": 2
+    },
+    {
+      "minute": 17,
+      "points": 2
+    },
+    {
+      "minute": 18,
+      "points": 8
+    },
+    {
+      "minute": 19,
+      "points": 2
+    },
+    {
+      "minute": 20,
+      "points": 3
+    },
+    {
+      "minute": 21,
+      "points": 4
+    },
+    {
+      "minute": 22,
+      "points": 6
+    },
+    {
+      "minute": 23,
+      "points": 4
+    },
+    {
+      "minute": 24,
+      "points": 0
+    },
+    {
+      "minute": 25,
+      "points": 1
+    },
+    {
+      "minute": 26,
+      "points": 7
+    },
+    {
+      "minute": 27,
+      "points": 2
+    },
+    {
+      "minute": 28,
+      "points": 4
+    },
+    {
+      "minute": 29,
+      "points": 2
+    },
+    {
+      "minute": 30,
+      "points": 4
+    },
+    {
+      "minute": 31,
+      "points": 2
+    },
+    {
+      "minute": 32,
+      "points": 6
+    },
+    {
+      "minute": 33,
+      "points": 6
+    },
+    {
+      "minute": 34,
+      "points": 10
+    },
+    {
+      "minute": 35,
+      "points": 7
+    },
+    {
+      "minute": 36,
+      "points": 0
+    },
+    {
+      "minute": 37,
+      "points": 0
+    },
+    {
+      "minute": 38,
+      "points": 9
+    },
+    {
+      "minute": 39,
+      "points": 6
+    },
+    {
+      "minute": 40,
+      "points": 6
+    },
+    {
+      "minute": 41,
+      "points": 2
+    },
+    {
+      "minute": 42,
+      "points": 4
+    },
+    {
+      "minute": 43,
+      "points": 8
+    },
+    {
+      "minute": 44,
+      "points": 2
+    },
+    {
+      "minute": 45,
+      "points": 6
+    },
+    {
+      "minute": 46,
+      "points": 4
+    },
+    {
+      "minute": 47,
+      "points": 5
+    },
+    {
+      "minute": 48,
+      "points": 2
+    }
+  ],
+  "scoringPlays": [
+    {
+      "minute": 1,
+      "period": 1,
+      "clock": "11:12",
+      "scoreValue": 2,
+      "text": "Andrew Nembhard makes two point shot (Tyrese Haliburton assists)",
+      "type": "Running Finger Roll Layup",
+      "homeScore": 2,
+      "awayScore": 0
+    },
+    {
+      "minute": 2,
+      "period": 1,
+      "clock": "10:27",
+      "scoreValue": 2,
+      "text": "Trayce Jackson-Davis makes 2-foot dunk (Buddy Hield assists)",
+      "type": "Cutting Dunk Shot",
+      "homeScore": 2,
+      "awayScore": 2
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:26",
+      "scoreValue": 2,
+      "text": "Pascal Siakam makes 13-foot two point shot (Tyrese Haliburton assists)",
+      "type": "Turnaround Jump Shot",
+      "homeScore": 4,
+      "awayScore": 2
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:02",
+      "scoreValue": 1,
+      "text": "Tyrese Haliburton makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 5,
+      "awayScore": 2
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:02",
+      "scoreValue": 1,
+      "text": "Tyrese Haliburton makes free throw 2 of 2",
+      "type": "Free Throw - 2 of 2",
+      "homeScore": 6,
+      "awayScore": 2
+    },
+    {
+      "minute": 4,
+      "period": 1,
+      "clock": "8:33",
+      "scoreValue": 2,
+      "text": "Bennedict Mathurin makes 8-foot two point shot",
+      "type": "Driving Floating Bank Jump Shot",
+      "homeScore": 8,
+      "awayScore": 2
+    },
+    {
+      "minute": 4,
+      "period": 1,
+      "clock": "8:03",
+      "scoreValue": 1,
+      "text": "Buddy Hield makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 8,
+      "awayScore": 3
+    },
+    {
+      "minute": 4,
+      "period": 1,
+      "clock": "8:03",
+      "scoreValue": 1,
+      "text": "Buddy Hield makes free throw 2 of 2",
+      "type": "Free Throw - 2 of 2",
+      "homeScore": 8,
+      "awayScore": 4
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:51",
+      "scoreValue": 2,
+      "text": "Andrew Nembhard makes 2-foot two point shot (Myles Turner assists)",
+      "type": "Driving Finger Roll Layup",
+      "homeScore": 10,
+      "awayScore": 4
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:29",
+      "scoreValue": 2,
+      "text": "Kyle Anderson makes 4-foot two point shot (Dennis Schroder assists)",
+      "type": "Driving Floating Bank Jump Shot",
+      "homeScore": 10,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:20",
+      "scoreValue": 2,
+      "text": "Tyrese Haliburton makes 4-foot two point shot",
+      "type": "Driving Finger Roll Layup",
+      "homeScore": 12,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:20",
+      "scoreValue": 1,
+      "text": "Tyrese Haliburton makes free throw 1 of 1",
+      "type": "Free Throw - 1 of 1",
+      "homeScore": 13,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:07",
+      "scoreValue": 1,
+      "text": "Trayce Jackson-Davis makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 13,
+      "awayScore": 7
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:07",
+      "scoreValue": 1,
+      "text": "Trayce Jackson-Davis makes free throw 2 of 2",
+      "type": "Free Throw - 2 of 2",
+      "homeScore": 13,
+      "awayScore": 8
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:54",
+      "scoreValue": 2,
+      "text": "Pascal Siakam makes 10-foot two point shot",
+      "type": "Turnaround Fade Away Jump Shot",
+      "homeScore": 15,
+      "awayScore": 8
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:42",
+      "scoreValue": 2,
+      "text": "Buddy Hield makes 3-foot two point shot",
+      "type": "Driving Finger Roll Layup",
+      "homeScore": 15,
+      "awayScore": 10
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:21",
+      "scoreValue": 3,
+      "text": "Lindy Waters III makes 28-foot three point jumper (Buddy Hield assists)",
+      "type": "Jump Shot",
+      "homeScore": 15,
+      "awayScore": 13
+    },
+    {
+      "minute": 7,
+      "period": 1,
+      "clock": "5:56",
+      "scoreValue": 2,
+      "text": "Thomas Bryant makes two point shot",
+      "type": "Layup Shot Putback",
+      "homeScore": 17,
+      "awayScore": 13
+    },
+    {
+      "minute": 8,
+      "period": 1,
+      "clock": "4:58",
+      "scoreValue": 3,
+      "text": "Pat Spencer makes 28-foot three point jumper (Kevon Looney assists)",
+      "type": "Jump Shot",
+      "homeScore": 17,
+      "awayScore": 16
+    },
+    {
+      "minute": 8,
+      "period": 1,
+      "clock": "4:30",
+      "scoreValue": 2,
+      "text": "Gui Santos makes 4-foot layup (Lindy Waters III assists)",
+      "type": "Cutting Layup Shot",
+      "homeScore": 17,
+      "awayScore": 18
+    }
+  ],
+  "summary": {
+    "totalPlays": 448,
+    "scoringPlays": 104,
+    "minutesWithData": 43,
+    "totalPointsTracked": 191,
+    "expectedTotal": 204
+  }
+}

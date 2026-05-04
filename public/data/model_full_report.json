@@ -1,0 +1,240 @@
+{
+  "trained_at": "2026-03-21T23:24:19.868506+00:00",
+  "training_time_sec": 904.8,
+  "n_train_rows": 279211,
+  "n_test_rows": 69878,
+  "n_games": 3697,
+  "feature_selection": {
+    "raw": 41,
+    "after_correlation": 29,
+    "after_importance": 20,
+    "selected": [
+      "elapsed_sec",
+      "score_diff",
+      "current_pace",
+      "home_pace",
+      "away_pace",
+      "q1_total_pts",
+      "q2_total_pts",
+      "q3_total_pts",
+      "pace_delta",
+      "pts_last_5min",
+      "home_team_idx",
+      "away_team_idx",
+      "home_avg_scored",
+      "home_avg_allowed",
+      "away_avg_scored",
+      "away_avg_allowed",
+      "expected_total",
+      "expected_diff",
+      "season_idx",
+      "month"
+    ],
+    "removed_corr": [
+      "current_away",
+      "current_home",
+      "current_total",
+      "elapsed_min",
+      "game_progress",
+      "is_second_half",
+      "pace_vs_avg",
+      "q1_away_pts",
+      "q1_home_pts",
+      "quarter",
+      "quarter_progress",
+      "remaining_sec"
+    ]
+  },
+  "feature_importances": [
+    {
+      "feature": "home_pace",
+      "gain": 0.396366
+    },
+    {
+      "feature": "elapsed_sec",
+      "gain": 0.120297
+    },
+    {
+      "feature": "home_avg_scored",
+      "gain": 0.076936
+    },
+    {
+      "feature": "current_pace",
+      "gain": 0.069275
+    },
+    {
+      "feature": "score_diff",
+      "gain": 0.040623
+    },
+    {
+      "feature": "away_avg_allowed",
+      "gain": 0.037457
+    },
+    {
+      "feature": "expected_diff",
+      "gain": 0.034823
+    },
+    {
+      "feature": "q1_total_pts",
+      "gain": 0.033808
+    },
+    {
+      "feature": "expected_total",
+      "gain": 0.031059
+    },
+    {
+      "feature": "pace_delta",
+      "gain": 0.019712
+    },
+    {
+      "feature": "q3_total_pts",
+      "gain": 0.018619
+    },
+    {
+      "feature": "q2_total_pts",
+      "gain": 0.017404
+    },
+    {
+      "feature": "away_team_idx",
+      "gain": 0.014754
+    },
+    {
+      "feature": "away_pace",
+      "gain": 0.014298
+    },
+    {
+      "feature": "season_idx",
+      "gain": 0.013343
+    },
+    {
+      "feature": "pts_last_5min",
+      "gain": 0.013041
+    },
+    {
+      "feature": "month",
+      "gain": 0.011569
+    },
+    {
+      "feature": "home_team_idx",
+      "gain": 0.011306
+    },
+    {
+      "feature": "away_avg_scored",
+      "gain": 0.010838
+    },
+    {
+      "feature": "home_avg_allowed",
+      "gain": 0.008959
+    },
+    {
+      "feature": "home_pct",
+      "gain": 0.00276
+    },
+    {
+      "feature": "abs_score_diff",
+      "gain": 0.002754
+    },
+    {
+      "feature": "sec_in_quarter",
+      "gain": 0.0
+    },
+    {
+      "feature": "is_tied",
+      "gain": 0.0
+    },
+    {
+      "feature": "pts_last_30s",
+      "gain": 0.0
+    },
+    {
+      "feature": "pts_last_2min",
+      "gain": 0.0
+    },
+    {
+      "feature": "home_pts_last_2min",
+      "gain": 0.0
+    },
+    {
+      "feature": "away_pts_last_2min",
+      "gain": 0.0
+    },
+    {
+      "feature": "momentum_diff",
+      "gain": 0.0
+    }
+  ],
+  "hyperparameter_search": {
+    "n_iter": 40,
+    "cv_folds": 3,
+    "home": {
+      "best_params": {
+        "subsample": 0.7,
+        "n_estimators": 150,
+        "min_child_weight": 10,
+        "max_depth": 5,
+        "learning_rate": 0.03,
+        "gamma": 0.3,
+        "colsample_bytree": 0.8
+      },
+      "cv_mae": 6.7328
+    },
+    "away": {
+      "best_params": {
+        "subsample": 0.9,
+        "n_estimators": 150,
+        "min_child_weight": 3,
+        "max_depth": 5,
+        "learning_rate": 0.03,
+        "gamma": 0.3,
+        "colsample_bytree": 0.8
+      },
+      "cv_mae": 6.9354
+    }
+  },
+  "home": {
+    "mae": 6.9892,
+    "rmse": 8.9901,
+    "r2": 0.5105,
+    "within_5_pct": 45.27,
+    "within_10_pct": 74.67,
+    "baseline_mae": 10.4108,
+    "improvement_pct": 32.87
+  },
+  "away": {
+    "mae": 6.6523,
+    "rmse": 8.6439,
+    "r2": 0.4964,
+    "within_5_pct": 48.21,
+    "within_10_pct": 77.14,
+    "baseline_mae": 9.7549,
+    "improvement_pct": 31.81
+  },
+  "per_quarter": [
+    {
+      "label": "Q1 (0-25%)",
+      "home_mae": 9.2742,
+      "away_mae": 8.9131,
+      "n_rows": 16598
+    },
+    {
+      "label": "Q2 (25-50%)",
+      "home_mae": 7.9862,
+      "away_mae": 7.6772,
+      "n_rows": 17760
+    },
+    {
+      "label": "Q3 (50-75%)",
+      "home_mae": 6.475,
+      "away_mae": 6.1235,
+      "n_rows": 17760
+    },
+    {
+      "label": "Q4 (75-100%)",
+      "home_mae": 4.3707,
+      "away_mae": 4.0433,
+      "n_rows": 17760
+    }
+  ],
+  "base_score_home": 115.2742,
+  "base_score_away": 113.2885
+}

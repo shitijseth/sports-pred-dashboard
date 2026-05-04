@@ -1,0 +1,408 @@
+{
+  "gameId": "401705092",
+  "teams": "MIL @ ORL",
+  "finalScore": "109 - 106",
+  "minuteByMinute": [
+    {
+      "minute": 1,
+      "points": 3
+    },
+    {
+      "minute": 2,
+      "points": 6
+    },
+    {
+      "minute": 3,
+      "points": 5
+    },
+    {
+      "minute": 4,
+      "points": 2
+    },
+    {
+      "minute": 5,
+      "points": 8
+    },
+    {
+      "minute": 6,
+      "points": 8
+    },
+    {
+      "minute": 7,
+      "points": 2
+    },
+    {
+      "minute": 8,
+      "points": 9
+    },
+    {
+      "minute": 9,
+      "points": 5
+    },
+    {
+      "minute": 10,
+      "points": 2
+    },
+    {
+      "minute": 11,
+      "points": 4
+    },
+    {
+      "minute": 12,
+      "points": 0
+    },
+    {
+      "minute": 13,
+      "points": 3
+    },
+    {
+      "minute": 14,
+      "points": 4
+    },
+    {
+      "minute": 15,
+      "points": 2
+    },
+    {
+      "minute": 16,
+      "points": 2
+    },
+    {
+      "minute": 17,
+      "points": 3
+    },
+    {
+      "minute": 18,
+      "points": 4
+    },
+    {
+      "minute": 19,
+      "points": 1
+    },
+    {
+      "minute": 20,
+      "points": 6
+    },
+    {
+      "minute": 21,
+      "points": 3
+    },
+    {
+      "minute": 22,
+      "points": 4
+    },
+    {
+      "minute": 23,
+      "points": 6
+    },
+    {
+      "minute": 24,
+      "points": 0
+    },
+    {
+      "minute": 25,
+      "points": 3
+    },
+    {
+      "minute": 26,
+      "points": 6
+    },
+    {
+      "minute": 27,
+      "points": 7
+    },
+    {
+      "minute": 28,
+      "points": 4
+    },
+    {
+      "minute": 29,
+      "points": 7
+    },
+    {
+      "minute": 30,
+      "points": 4
+    },
+    {
+      "minute": 31,
+      "points": 0
+    },
+    {
+      "minute": 32,
+      "points": 4
+    },
+    {
+      "minute": 33,
+      "points": 7
+    },
+    {
+      "minute": 34,
+      "points": 5
+    },
+    {
+      "minute": 35,
+      "points": 6
+    },
+    {
+      "minute": 36,
+      "points": 0
+    },
+    {
+      "minute": 37,
+      "points": 4
+    },
+    {
+      "minute": 38,
+      "points": 0
+    },
+    {
+      "minute": 39,
+      "points": 4
+    },
+    {
+      "minute": 40,
+      "points": 6
+    },
+    {
+      "minute": 41,
+      "points": 4
+    },
+    {
+      "minute": 42,
+      "points": 3
+    },
+    {
+      "minute": 43,
+      "points": 7
+    },
+    {
+      "minute": 44,
+      "points": 9
+    },
+    {
+      "minute": 45,
+      "points": 4
+    },
+    {
+      "minute": 46,
+      "points": 2
+    },
+    {
+      "minute": 47,
+      "points": 5
+    },
+    {
+      "minute": 48,
+      "points": 0
+    }
+  ],
+  "scoringPlays": [
+    {
+      "minute": 1,
+      "period": 1,
+      "clock": "11:17",
+      "scoreValue": 3,
+      "text": "Taurean Prince makes 25-foot three point jumper (Giannis Antetokounmpo assists)",
+      "type": "Jump Shot",
+      "homeScore": 0,
+      "awayScore": 3
+    },
+    {
+      "minute": 2,
+      "period": 1,
+      "clock": "10:49",
+      "scoreValue": 3,
+      "text": "Brook Lopez makes 27-foot three point jumper (Damian Lillard assists)",
+      "type": "Jump Shot",
+      "homeScore": 0,
+      "awayScore": 6
+    },
+    {
+      "minute": 2,
+      "period": 1,
+      "clock": "10:22",
+      "scoreValue": 3,
+      "text": "Cole Anthony makes 22-foot three point jumper (Kentavious Caldwell-Pope assists)",
+      "type": "Jump Shot",
+      "homeScore": 3,
+      "awayScore": 6
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:51",
+      "scoreValue": 2,
+      "text": "Goga Bitadze makes 3-foot dunk (Paolo Banchero assists)",
+      "type": "Cutting Dunk Shot",
+      "homeScore": 5,
+      "awayScore": 6
+    },
+    {
+      "minute": 3,
+      "period": 1,
+      "clock": "9:22",
+      "scoreValue": 3,
+      "text": "Tristan da Silva makes 23-foot three point shot (Paolo Banchero assists)",
+      "type": "Running Jump Shot",
+      "homeScore": 8,
+      "awayScore": 6
+    },
+    {
+      "minute": 4,
+      "period": 1,
+      "clock": "8:07",
+      "scoreValue": 2,
+      "text": "Goga Bitadze makes tip shot",
+      "type": "Tip Shot",
+      "homeScore": 10,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:41",
+      "scoreValue": 3,
+      "text": "Paolo Banchero makes 24-foot three point step back jumpshot",
+      "type": "Step Back Jump Shot",
+      "homeScore": 13,
+      "awayScore": 6
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:33",
+      "scoreValue": 2,
+      "text": "Damian Lillard makes 8-foot two point shot",
+      "type": "Driving Floating Bank Jump Shot",
+      "homeScore": 13,
+      "awayScore": 8
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:33",
+      "scoreValue": 1,
+      "text": "Damian Lillard makes free throw 1 of 1",
+      "type": "Free Throw - 1 of 1",
+      "homeScore": 13,
+      "awayScore": 9
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:16",
+      "scoreValue": 1,
+      "text": "Cole Anthony makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 14,
+      "awayScore": 9
+    },
+    {
+      "minute": 5,
+      "period": 1,
+      "clock": "7:16",
+      "scoreValue": 1,
+      "text": "Cole Anthony makes free throw 2 of 2",
+      "type": "Free Throw - 2 of 2",
+      "homeScore": 15,
+      "awayScore": 9
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:58",
+      "scoreValue": 3,
+      "text": "Taurean Prince makes 26-foot three point jumper (Damian Lillard assists)",
+      "type": "Jump Shot",
+      "homeScore": 15,
+      "awayScore": 12
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:23",
+      "scoreValue": 2,
+      "text": "Giannis Antetokounmpo makes 1-foot two point shot",
+      "type": "Reverse Layup Shot",
+      "homeScore": 15,
+      "awayScore": 14
+    },
+    {
+      "minute": 6,
+      "period": 1,
+      "clock": "6:01",
+      "scoreValue": 3,
+      "text": "Kentavious Caldwell-Pope makes 25-foot three point jumper (Jonathan Isaac assists)",
+      "type": "Jump Shot",
+      "homeScore": 18,
+      "awayScore": 14
+    },
+    {
+      "minute": 7,
+      "period": 1,
+      "clock": "5:29",
+      "scoreValue": 2,
+      "text": "Tristan da Silva makes driving layup (Wendell Carter Jr. assists)",
+      "type": "Driving Layup Shot",
+      "homeScore": 20,
+      "awayScore": 14
+    },
+    {
+      "minute": 8,
+      "period": 1,
+      "clock": "4:59",
+      "scoreValue": 2,
+      "text": "Jonathan Isaac makes layup (Tristan da Silva assists)",
+      "type": "Layup Shot",
+      "homeScore": 22,
+      "awayScore": 14
+    },
+    {
+      "minute": 8,
+      "period": 1,
+      "clock": "4:39",
+      "scoreValue": 2,
+      "text": "Giannis Antetokounmpo makes 1-foot dunk",
+      "type": "Putback Dunk Shot",
+      "homeScore": 22,
+      "awayScore": 16
+    },
+    {
+      "minute": 8,
+      "period": 1,
+      "clock": "4:13",
+      "scoreValue": 2,
+      "text": "Giannis Antetokounmpo makes dunk (Khris Middleton assists)",
+      "type": "Running Alley Oop Dunk Shot",
+      "homeScore": 22,
+      "awayScore": 18
+    },
+    {
+      "minute": 9,
+      "period": 1,
+      "clock": "3:43",
+      "scoreValue": 3,
+      "text": "Bobby Portis makes 25-foot three point jumper (Damian Lillard assists)",
+      "type": "Jump Shot",
+      "homeScore": 22,
+      "awayScore": 21
+    },
+    {
+      "minute": 9,
+      "period": 1,
+      "clock": "3:10",
+      "scoreValue": 1,
+      "text": "Anthony Black makes free throw 1 of 2",
+      "type": "Free Throw - 1 of 2",
+      "homeScore": 23,
+      "awayScore": 21
+    }
+  ],
+  "summary": {
+    "totalPlays": 471,
+    "scoringPlays": 112,
+    "minutesWithData": 42,
+    "totalPointsTracked": 193,
+    "expectedTotal": 215
+  }
+}

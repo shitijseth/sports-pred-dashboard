@@ -1,0 +1,417 @@
+{
+  "testDate": "2026-01-19T03:19:34.707Z",
+  "summary": {
+    "periodsWithData": 9,
+    "totalPeriodsTested": 10,
+    "totalGamesTested": 27,
+    "totalSuccessful": null,
+    "successRate": "NaN",
+    "overallAccuracy": "100.0",
+    "oldestDataFound": "Jan 2023 (2022-23 Season)"
+  },
+  "detailedResults": [
+    {
+      "date": "Fri Jan 10 2025",
+      "dateStr": "20250110",
+      "label": "Recent (2024-25 Season)",
+      "gamesFound": 7,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401705091",
+          "teams": "GS @ IND",
+          "expectedTotal": 204,
+          "totalPlays": 448,
+          "scoringPlays": 104,
+          "totalPoints": 204,
+          "minutesWithData": 49,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401705092",
+          "teams": "MIL @ ORL",
+          "expectedTotal": 215,
+          "totalPlays": 471,
+          "scoringPlays": 112,
+          "totalPoints": 215,
+          "minutesWithData": 53,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401705093",
+          "teams": "NO @ PHI",
+          "expectedTotal": 238,
+          "totalPlays": 471,
+          "scoringPlays": 120,
+          "totalPoints": 238,
+          "minutesWithData": 49,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Sun Dec 15 2024",
+      "dateStr": "20241215",
+      "label": "Dec 2024 (2024-25 Season)",
+      "gamesFound": 7,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401736810",
+          "teams": "NO @ IND",
+          "expectedTotal": 223,
+          "totalPlays": 478,
+          "scoringPlays": 118,
+          "totalPoints": 223,
+          "minutesWithData": 48,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401736811",
+          "teams": "BOS @ WSH",
+          "expectedTotal": 210,
+          "totalPlays": 490,
+          "scoringPlays": 99,
+          "totalPoints": 210,
+          "minutesWithData": 45,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401737902",
+          "teams": "NY @ ORL",
+          "expectedTotal": 191,
+          "totalPlays": 443,
+          "scoringPlays": 103,
+          "totalPoints": 191,
+          "minutesWithData": 53,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Fri Nov 01 2024",
+      "dateStr": "20241101",
+      "label": "Nov 2024 (Early 2024-25)",
+      "gamesFound": 9,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401704698",
+          "teams": "BOS @ CHA",
+          "expectedTotal": 233,
+          "totalPlays": 482,
+          "scoringPlays": 118,
+          "totalPoints": 233,
+          "minutesWithData": 49,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401704699",
+          "teams": "ORL @ CLE",
+          "expectedTotal": 229,
+          "totalPlays": 468,
+          "scoringPlays": 118,
+          "totalPoints": 229,
+          "minutesWithData": 50,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401704700",
+          "teams": "NY @ DET",
+          "expectedTotal": 226,
+          "totalPlays": 419,
+          "scoringPlays": 104,
+          "totalPoints": 226,
+          "minutesWithData": 50,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Thu Oct 24 2024",
+      "dateStr": "20241024",
+      "label": "Oct 2024 (Season Start)",
+      "gamesFound": 4,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401704639",
+          "teams": "BOS @ WSH",
+          "expectedTotal": 224,
+          "totalPlays": 488,
+          "scoringPlays": 117,
+          "totalPoints": 224,
+          "minutesWithData": 51,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401704640",
+          "teams": "SA @ DAL",
+          "expectedTotal": 229,
+          "totalPlays": 508,
+          "scoringPlays": 117,
+          "totalPoints": 229,
+          "minutesWithData": 45,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401704641",
+          "teams": "OKC @ DEN",
+          "expectedTotal": 189,
+          "totalPlays": 497,
+          "scoringPlays": 96,
+          "totalPoints": 189,
+          "minutesWithData": 47,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Fri Mar 15 2024",
+      "dateStr": "20240315",
+      "label": "Mar 2024 (Late 2023-24)",
+      "gamesFound": 6,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401585589",
+          "teams": "PHX @ CHA",
+          "expectedTotal": 203,
+          "totalPlays": 471,
+          "scoringPlays": 111,
+          "totalPoints": 203,
+          "minutesWithData": 51,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401585590",
+          "teams": "MIA @ DET",
+          "expectedTotal": 203,
+          "totalPlays": 441,
+          "scoringPlays": 107,
+          "totalPoints": 203,
+          "minutesWithData": 50,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401585591",
+          "teams": "ORL @ TOR",
+          "expectedTotal": 216,
+          "totalPlays": 440,
+          "scoringPlays": 110,
+          "totalPoints": 216,
+          "minutesWithData": 48,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Sat Jan 20 2024",
+      "dateStr": "20240120",
+      "label": "Jan 2024 (Mid 2023-24)",
+      "gamesFound": 8,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401585220",
+          "teams": "MIL @ DET",
+          "expectedTotal": 276,
+          "totalPlays": 508,
+          "scoringPlays": 152,
+          "totalPoints": 276,
+          "minutesWithData": 58,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401585221",
+          "teams": "PHI @ CHA",
+          "expectedTotal": 186,
+          "totalPlays": 459,
+          "scoringPlays": 101,
+          "totalPoints": 186,
+          "minutesWithData": 49,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401585222",
+          "teams": "SA @ WSH",
+          "expectedTotal": 258,
+          "totalPlays": 504,
+          "scoringPlays": 137,
+          "totalPoints": 258,
+          "minutesWithData": 56,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Sun Dec 10 2023",
+      "dateStr": "20231210",
+      "gamesFound": 0,
+      "gamesTested": 0,
+      "results": []
+    },
+    {
+      "date": "Wed Oct 25 2023",
+      "dateStr": "20231025",
+      "label": "Oct 2023 (2023-24 Start)",
+      "gamesFound": 12,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401584691",
+          "teams": "ATL @ CHA",
+          "expectedTotal": 226,
+          "totalPlays": 501,
+          "scoringPlays": 128,
+          "totalPoints": 226,
+          "minutesWithData": 50,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401584692",
+          "teams": "WSH @ IND",
+          "expectedTotal": 263,
+          "totalPlays": 489,
+          "scoringPlays": 134,
+          "totalPoints": 263,
+          "minutesWithData": 53,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401584693",
+          "teams": "BOS @ NY",
+          "expectedTotal": 212,
+          "totalPlays": 498,
+          "scoringPlays": 109,
+          "totalPoints": 212,
+          "minutesWithData": 49,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Sat Apr 15 2023",
+      "dateStr": "20230415",
+      "label": "Apr 2023 (2022-23 Playoffs)",
+      "gamesFound": 4,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401540750",
+          "teams": "BKN @ PHI",
+          "expectedTotal": 222,
+          "totalPlays": 415,
+          "scoringPlays": 107,
+          "totalPoints": 222,
+          "minutesWithData": 48,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401540751",
+          "teams": "ATL @ BOS",
+          "expectedTotal": 211,
+          "totalPlays": 467,
+          "scoringPlays": 113,
+          "totalPoints": 211,
+          "minutesWithData": 51,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401540752",
+          "teams": "NY @ CLE",
+          "expectedTotal": 198,
+          "totalPlays": 453,
+          "scoringPlays": 107,
+          "totalPoints": 198,
+          "minutesWithData": 46,
+          "accuracy": 100
+        }
+      ]
+    },
+    {
+      "date": "Sun Jan 15 2023",
+      "dateStr": "20230115",
+      "label": "Jan 2023 (2022-23 Season)",
+      "gamesFound": 8,
+      "gamesTested": 3,
+      "successCount": 3,
+      "avgAccuracy": 100,
+      "results": [
+        {
+          "success": true,
+          "gameId": "401468803",
+          "teams": "NY @ DET",
+          "expectedTotal": 221,
+          "totalPlays": 431,
+          "scoringPlays": 114,
+          "totalPoints": 221,
+          "minutesWithData": 50,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401468804",
+          "teams": "HOU @ LAC",
+          "expectedTotal": 221,
+          "totalPlays": 462,
+          "scoringPlays": 116,
+          "totalPoints": 221,
+          "minutesWithData": 50,
+          "accuracy": 100
+        },
+        {
+          "success": true,
+          "gameId": "401468805",
+          "teams": "GS @ CHI",
+          "expectedTotal": 250,
+          "totalPlays": 480,
+          "scoringPlays": 125,
+          "totalPoints": 250,
+          "minutesWithData": 54,
+          "accuracy": 100
+        }
+      ]
+    }
+  ]
+}

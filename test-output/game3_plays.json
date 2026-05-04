@@ -1,0 +1,1938 @@
+[
+  {
+    "id": "4017050934",
+    "sequenceNumber": "4",
+    "type": {
+      "id": "615",
+      "text": "Jumpball"
+    },
+    "text": "Yves Missi vs. Guerschon Yabusele (Javonte Green gains possession)",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "12:00"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4017844"
+        }
+      },
+      {
+        "athlete": {
+          "id": "2596112"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:07Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Jump Ball"
+  },
+  {
+    "id": "4017050938",
+    "sequenceNumber": "8",
+    "type": {
+      "id": "64",
+      "text": "Traveling"
+    },
+    "text": "Yves Missi traveling",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:38"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:38Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 16,
+      "y": -2
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "4017050939",
+    "sequenceNumber": "9",
+    "type": {
+      "id": "90",
+      "text": "Out of Bounds - Bad Pass Turnover"
+    },
+    "text": "Guerschon Yabusele out of bounds bad pass turnover",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:17"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4017844"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:03Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 26,
+      "y": 2
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "40170509310",
+    "sequenceNumber": "10",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Dejounte Murray misses 26-foot three point jumper",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:58"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:27Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 8,
+      "y": 21
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509311",
+    "sequenceNumber": "11",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Guerschon Yabusele defensive rebound",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:55"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4017844"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:30Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 8,
+      "y": 21
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509312",
+    "sequenceNumber": "12",
+    "type": {
+      "id": "131",
+      "text": "Pullup Jump Shot"
+    },
+    "text": "Tyrese Maxey misses 28-foot three point pullup jump shot",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:48"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:38Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 9,
+      "y": 24
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509313",
+    "sequenceNumber": "13",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Dejounte Murray defensive rebound",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:44"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:42Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 9,
+      "y": 24
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509314",
+    "sequenceNumber": "14",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Dejounte Murray misses 26-foot three point jumper",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:25"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:02Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 12,
+      "y": 23
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509315",
+    "sequenceNumber": "15",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Paul George defensive rebound",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:21"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:06Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 12,
+      "y": 23
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509316",
+    "sequenceNumber": "16",
+    "type": {
+      "id": "113",
+      "text": "Running Jump Shot"
+    },
+    "text": "Paul George misses 30-foot three point shot",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:15"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:10Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 9,
+      "y": 26
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509317",
+    "sequenceNumber": "17",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Dejounte Murray defensive rebound",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:12"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:13Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 9,
+      "y": 26
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509318",
+    "sequenceNumber": "18",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "CJ McCollum misses 27-foot three point jumper",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:04"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:22Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 32,
+      "y": 27
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509319",
+    "sequenceNumber": "19",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Paul George defensive rebound",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:02"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:24Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 32,
+      "y": 27
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509320",
+    "sequenceNumber": "20",
+    "type": {
+      "id": "109",
+      "text": "Running Layup Shot"
+    },
+    "text": "Paul George makes two point shot",
+    "awayScore": 0,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:56"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:31Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 24,
+      "y": 2
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509321",
+    "sequenceNumber": "21",
+    "type": {
+      "id": "118",
+      "text": "Alley Oop Dunk Shot"
+    },
+    "text": "Yves Missi makes alley oop dunk shot (Dejounte Murray assists)",
+    "awayScore": 2,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:41"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      },
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:45Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 25,
+      "y": 1
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509323",
+    "sequenceNumber": "23",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Guerschon Yabusele misses 26-foot three point jumper",
+    "awayScore": 2,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:29"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4017844"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:57Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 41,
+      "y": 22
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509324",
+    "sequenceNumber": "24",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Dejounte Murray defensive rebound",
+    "awayScore": 2,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:25"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:01Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 41,
+      "y": 22
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509325",
+    "sequenceNumber": "25",
+    "type": {
+      "id": "45",
+      "text": "Personal Foul"
+    },
+    "text": "Kelly Oubre Jr. personal foul",
+    "awayScore": 2,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:23"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3133603"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:06Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 37,
+      "y": 29
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509327",
+    "sequenceNumber": "27",
+    "type": {
+      "id": "128",
+      "text": "Driving Finger Roll Layup"
+    },
+    "text": "Dejounte Murray makes 1-foot two point shot (CJ McCollum assists)",
+    "awayScore": 4,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:08"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      },
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:35Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 26,
+      "y": 2
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509329",
+    "sequenceNumber": "29",
+    "type": {
+      "id": "132",
+      "text": "Step Back Jump Shot"
+    },
+    "text": "Kelly Oubre Jr. misses 13-foot step back jumpshot",
+    "awayScore": 4,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:51"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3133603"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:53Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 21,
+      "y": 13
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509330",
+    "sequenceNumber": "30",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Javonte Green defensive rebound",
+    "awayScore": 4,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:47"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2596112"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:57Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 21,
+      "y": 13
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509331",
+    "sequenceNumber": "31",
+    "type": {
+      "id": "145",
+      "text": "Driving Floating Bank Jump Shot"
+    },
+    "text": "CJ McCollum makes 1-foot two point shot (Javonte Green assists)",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:42"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      },
+      {
+        "athlete": {
+          "id": "2596112"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:02Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 27,
+      "y": 1
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509333",
+    "sequenceNumber": "33",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Paul George misses 28-foot three point jumper",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:29"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:14Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 18,
+      "y": 28
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509334",
+    "sequenceNumber": "34",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Caleb Martin offensive rebound",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:26"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3138160"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:18Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 18,
+      "y": 28
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509335",
+    "sequenceNumber": "35",
+    "type": {
+      "id": "110",
+      "text": "Driving Layup Shot"
+    },
+    "text": "Yves Missi blocks Kelly Oubre Jr. 's 3-foot driving layup",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:22"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3133603"
+        }
+      },
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:22Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 22,
+      "y": 3
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509337",
+    "sequenceNumber": "37",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "76ers offensive team rebound",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:22"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "wallclock": "2025-01-11T00:15:22Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 22,
+      "y": 3
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509339",
+    "sequenceNumber": "39",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Caleb Martin misses 23-foot three point jumper",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:18"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3138160"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:48Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 48,
+      "y": 3
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509340",
+    "sequenceNumber": "40",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Yves Missi defensive rebound",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:14"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:51Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 48,
+      "y": 3
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509341",
+    "sequenceNumber": "41",
+    "type": {
+      "id": "109",
+      "text": "Running Layup Shot"
+    },
+    "text": "Dejounte Murray misses two point shot",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:09"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:57Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 24,
+      "y": 0
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509342",
+    "sequenceNumber": "42",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Yves Missi offensive rebound",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:04"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:01Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 24,
+      "y": 0
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509343",
+    "sequenceNumber": "43",
+    "type": {
+      "id": "94",
+      "text": "Tip Shot"
+    },
+    "text": "Yves Missi misses tip shot",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:04"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:01Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 25,
+      "y": 0
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509344",
+    "sequenceNumber": "44",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Tyrese Maxey defensive rebound",
+    "awayScore": 6,
+    "homeScore": 2,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:04"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:01Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 25,
+      "y": 0
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509345",
+    "sequenceNumber": "45",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Caleb Martin makes 23-foot three point jumper (Tyrese Maxey assists)",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:00"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3138160"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:06Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 2,
+      "y": 2
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509347",
+    "sequenceNumber": "47",
+    "type": {
+      "id": "144",
+      "text": "Driving Floating Jump Shot"
+    },
+    "text": "Caleb Martin blocks CJ McCollum 's 5-foot driving floating jump shot",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:46"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      },
+      {
+        "athlete": {
+          "id": "3138160"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:20Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 27,
+      "y": 5
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509349",
+    "sequenceNumber": "49",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Jordan Hawkins offensive rebound",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:46"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4683750"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:20Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 27,
+      "y": 5
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509350",
+    "sequenceNumber": "50",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Jordan Hawkins misses 25-foot three point jumper",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:43"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4683750"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:24Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 8,
+      "y": 19
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509351",
+    "sequenceNumber": "51",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Paul George defensive rebound",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:41"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:26Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 8,
+      "y": 19
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509352",
+    "sequenceNumber": "52",
+    "type": {
+      "id": "132",
+      "text": "Step Back Jump Shot"
+    },
+    "text": "Tyrese Maxey makes 18-foot step back jumpshot (Paul George assists)",
+    "awayScore": 6,
+    "homeScore": 7,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:37"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:30Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 30,
+      "y": 18
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509354",
+    "sequenceNumber": "54",
+    "type": {
+      "id": "62",
+      "text": "Bad Pass\nTurnover"
+    },
+    "text": "Dejounte Murray bad pass (Tyrese Maxey steals)",
+    "awayScore": 6,
+    "homeScore": 7,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:21"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3907497"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:45Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 34,
+      "y": 33
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "40170509356",
+    "sequenceNumber": "56",
+    "type": {
+      "id": "116",
+      "text": "Running Dunk Shot"
+    },
+    "text": "Tyrese Maxey makes 1-foot dunk",
+    "awayScore": 6,
+    "homeScore": 9,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:17"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:48Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 24,
+      "y": 0
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509357",
+    "sequenceNumber": "57",
+    "type": {
+      "id": "42",
+      "text": "Offensive Foul"
+    },
+    "text": "Yves Missi offensive foul",
+    "awayScore": 6,
+    "homeScore": 9,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:05"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:05Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 29,
+      "y": 8
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509359",
+    "sequenceNumber": "59",
+    "type": {
+      "id": "84",
+      "text": "Offensive Foul Turnover"
+    },
+    "text": "Yves Missi turnover",
+    "awayScore": 6,
+    "homeScore": 9,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:05"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "5061589"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:05Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 29,
+      "y": 8
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "40170509360",
+    "sequenceNumber": "60",
+    "type": {
+      "id": "131",
+      "text": "Pullup Jump Shot"
+    },
+    "text": "Tyrese Maxey makes 14-foot pullup jump shot",
+    "awayScore": 6,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:53"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:28Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 31,
+      "y": 13
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509361",
+    "sequenceNumber": "61",
+    "type": {
+      "id": "44",
+      "text": "Shooting Foul"
+    },
+    "text": "Tyrese Maxey shooting foul",
+    "awayScore": 6,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:39"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4431678"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:42Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 12,
+      "y": 23
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509364",
+    "sequenceNumber": "64",
+    "type": {
+      "id": "16",
+      "text": "Full Timeout"
+    },
+    "text": "76ers Full timeout",
+    "awayScore": 6,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:39"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "wallclock": "2025-01-11T00:17:58Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Timeout"
+  },
+  {
+    "id": "40170509365",
+    "sequenceNumber": "65",
+    "type": {
+      "id": "100",
+      "text": "Free Throw - 1 of 3"
+    },
+    "text": "CJ McCollum makes free throw 1 of 3",
+    "awayScore": 7,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:39"
+    },
+    "scoringPlay": true,
+    "scoreValue": 1,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:21:04Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "+1 Point"
+  },
+  {
+    "id": "40170509366",
+    "sequenceNumber": "66",
+    "type": {
+      "id": "101",
+      "text": "Free Throw - 2 of 3"
+    },
+    "text": "CJ McCollum makes free throw 2 of 3",
+    "awayScore": 8,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:39"
+    },
+    "scoringPlay": true,
+    "scoreValue": 1,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:21:04Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "+1 Point"
+  },
+  {
+    "id": "40170509367",
+    "sequenceNumber": "67",
+    "type": {
+      "id": "102",
+      "text": "Free Throw - 3 of 3"
+    },
+    "text": "CJ McCollum makes free throw 3 of 3",
+    "awayScore": 9,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:39"
+    },
+    "scoringPlay": true,
+    "scoreValue": 1,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2490149"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:21:04Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "+1 Point"
+  },
+  {
+    "id": "40170509368",
+    "sequenceNumber": "68",
+    "type": {
+      "id": "110",
+      "text": "Driving Layup Shot"
+    },
+    "text": "Paul George misses driving layup",
+    "awayScore": 9,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:24"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "20"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4251"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:21:46Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 29,
+      "y": 1
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509369",
+    "sequenceNumber": "69",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Javonte Green defensive rebound",
+    "awayScore": 9,
+    "homeScore": 11,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:21"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "3"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2596112"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:21:49Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 29,
+      "y": 1
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  }
+]

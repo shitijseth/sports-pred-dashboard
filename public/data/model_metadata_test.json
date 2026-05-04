@@ -1,0 +1,31 @@
+{
+  "base_score_home": 117.5083,
+  "base_score_away": 114.0074,
+  "features": [
+    "elapsed_sec",
+    "score_diff",
+    "abs_score_diff",
+    "home_pct",
+    "current_pace",
+    "home_pace",
+    "q1_total_pts",
+    "q2_total_pts",
+    "q1_away_pts",
+    "home_team_idx",
+    "away_team_idx",
+    "home_avg_scored",
+    "home_avg_allowed",
+    "away_avg_scored",
+    "away_avg_allowed",
+    "expected_total",
+    "expected_diff",
+    "season_idx",
+    "month"
+  ],
+  "n_features": 19,
+  "home_mae": 8.1104,
+  "away_mae": 6.258,
+  "trained_at": "2026-03-16T15:39:10.498053+00:00",
+  "test_run": true,
+  "sample_games": 100
+}

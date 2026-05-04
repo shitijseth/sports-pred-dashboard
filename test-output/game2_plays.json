@@ -1,0 +1,1955 @@
+[
+  {
+    "id": "4017050924",
+    "sequenceNumber": "4",
+    "type": {
+      "id": "615",
+      "text": "Jumpball"
+    },
+    "text": "Brook Lopez vs. Goga Bitadze (Andre Jackson Jr. gains possession)",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "12:00"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3448"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4432190"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:08Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Jump Ball"
+  },
+  {
+    "id": "4017050927",
+    "sequenceNumber": "7",
+    "type": {
+      "id": "45",
+      "text": "Personal Foul"
+    },
+    "text": "Goga Bitadze personal foul",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:45"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:21Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 20,
+      "y": 5
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "4017050929",
+    "sequenceNumber": "9",
+    "type": {
+      "id": "120",
+      "text": "Turnaround Hook Shot"
+    },
+    "text": "Giannis Antetokounmpo misses 8-foot two point shot",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:38"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:46Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 24,
+      "y": 8
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509210",
+    "sequenceNumber": "10",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Paolo Banchero defensive rebound",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:35"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:49Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 24,
+      "y": 8
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509211",
+    "sequenceNumber": "11",
+    "type": {
+      "id": "62",
+      "text": "Bad Pass\nTurnover"
+    },
+    "text": "Kentavious Caldwell-Pope bad pass (Taurean Prince steals)",
+    "awayScore": 0,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:27"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2581018"
+        }
+      },
+      {
+        "athlete": {
+          "id": "2990962"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:11:57Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 24,
+      "y": 8
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "40170509213",
+    "sequenceNumber": "13",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Taurean Prince makes 25-foot three point jumper (Giannis Antetokounmpo assists)",
+    "awayScore": 3,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "11:17"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2990962"
+        }
+      },
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:06Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 3,
+      "y": 14
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509214",
+    "sequenceNumber": "14",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Cole Anthony misses 25-foot three point jumper",
+    "awayScore": 3,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:58"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432809"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:27Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 3,
+      "y": 13
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509215",
+    "sequenceNumber": "15",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Giannis Antetokounmpo defensive rebound",
+    "awayScore": 3,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:54"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:31Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 3,
+      "y": 13
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509216",
+    "sequenceNumber": "16",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Brook Lopez makes 27-foot three point jumper (Damian Lillard assists)",
+    "awayScore": 6,
+    "homeScore": 0,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:49"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3448"
+        }
+      },
+      {
+        "athlete": {
+          "id": "6606"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:12:36Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 9,
+      "y": 23
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509218",
+    "sequenceNumber": "18",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Cole Anthony makes 22-foot three point jumper (Kentavious Caldwell-Pope assists)",
+    "awayScore": 6,
+    "homeScore": 3,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:22"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432809"
+        }
+      },
+      {
+        "athlete": {
+          "id": "2581018"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:01Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 2,
+      "y": 1
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509220",
+    "sequenceNumber": "20",
+    "type": {
+      "id": "121",
+      "text": "Fade Away Jump Shot"
+    },
+    "text": "Damian Lillard misses 17-foot two point shot",
+    "awayScore": 6,
+    "homeScore": 3,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:12"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "6606"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:12Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 26,
+      "y": 18
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509221",
+    "sequenceNumber": "21",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Giannis Antetokounmpo offensive rebound",
+    "awayScore": 6,
+    "homeScore": 3,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:08"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:16Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 26,
+      "y": 18
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509222",
+    "sequenceNumber": "22",
+    "type": {
+      "id": "87",
+      "text": "Out of Bounds - Lost Ball Turnover"
+    },
+    "text": "Giannis Antetokounmpo out of bounds lost ball turnover",
+    "awayScore": 6,
+    "homeScore": 3,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "10:05"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:21Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 20,
+      "y": 0
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "40170509223",
+    "sequenceNumber": "23",
+    "type": {
+      "id": "151",
+      "text": "Cutting Dunk Shot"
+    },
+    "text": "Goga Bitadze makes 3-foot dunk (Paolo Banchero assists)",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:51"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:13:43Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 25,
+      "y": 4
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509226",
+    "sequenceNumber": "26",
+    "type": {
+      "id": "132",
+      "text": "Step Back Jump Shot"
+    },
+    "text": "Andre Jackson Jr. misses 23-foot three point step back jumpshot",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:31"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432190"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:03Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 2,
+      "y": 4
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509227",
+    "sequenceNumber": "27",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Paolo Banchero defensive rebound",
+    "awayScore": 6,
+    "homeScore": 5,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:28"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:06Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 2,
+      "y": 4
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509228",
+    "sequenceNumber": "28",
+    "type": {
+      "id": "113",
+      "text": "Running Jump Shot"
+    },
+    "text": "Tristan da Silva makes 23-foot three point shot (Paolo Banchero assists)",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "9:22"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4702382"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:12Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 48,
+      "y": 3
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509230",
+    "sequenceNumber": "30",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Brook Lopez misses 28-foot three point jumper",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:55"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3448"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:39Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 13,
+      "y": 26
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509231",
+    "sequenceNumber": "31",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Paolo Banchero defensive rebound",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:52"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:42Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 13,
+      "y": 26
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509232",
+    "sequenceNumber": "32",
+    "type": {
+      "id": "131",
+      "text": "Pullup Jump Shot"
+    },
+    "text": "Paolo Banchero misses 24-foot three point pullup jump shot",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:39"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:55Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 6,
+      "y": 15
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509233",
+    "sequenceNumber": "33",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Giannis Antetokounmpo defensive rebound",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:36"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:14:58Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 6,
+      "y": 15
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509234",
+    "sequenceNumber": "34",
+    "type": {
+      "id": "116",
+      "text": "Running Dunk Shot"
+    },
+    "text": "Giannis Antetokounmpo misses dunk",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:33"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:01Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 27,
+      "y": 3
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509235",
+    "sequenceNumber": "35",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Goga Bitadze defensive rebound",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:29"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:05Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 27,
+      "y": 3
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509236",
+    "sequenceNumber": "36",
+    "type": {
+      "id": "45",
+      "text": "Personal Foul"
+    },
+    "text": "Andre Jackson Jr. personal foul",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:19"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432190"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:18Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 26,
+      "y": 3
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509238",
+    "sequenceNumber": "38",
+    "type": {
+      "id": "145",
+      "text": "Driving Floating Bank Jump Shot"
+    },
+    "text": "Kentavious Caldwell-Pope misses two point shot",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:11"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2581018"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:50Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 18,
+      "y": 4
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509239",
+    "sequenceNumber": "39",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Goga Bitadze offensive rebound",
+    "awayScore": 6,
+    "homeScore": 8,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:07"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:54Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 18,
+      "y": 4
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509240",
+    "sequenceNumber": "40",
+    "type": {
+      "id": "94",
+      "text": "Tip Shot"
+    },
+    "text": "Goga Bitadze makes tip shot",
+    "awayScore": 6,
+    "homeScore": 10,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "8:07"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:15:54Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 25,
+      "y": 0
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509241",
+    "sequenceNumber": "41",
+    "type": {
+      "id": "121",
+      "text": "Fade Away Jump Shot"
+    },
+    "text": "Giannis Antetokounmpo misses 13-foot two point shot",
+    "awayScore": 6,
+    "homeScore": 10,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:54"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:06Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 21,
+      "y": 13
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509242",
+    "sequenceNumber": "42",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Cole Anthony defensive rebound",
+    "awayScore": 6,
+    "homeScore": 10,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:50"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432809"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:10Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 21,
+      "y": 13
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509243",
+    "sequenceNumber": "43",
+    "type": {
+      "id": "132",
+      "text": "Step Back Jump Shot"
+    },
+    "text": "Paolo Banchero makes 24-foot three point step back jumpshot",
+    "awayScore": 6,
+    "homeScore": 13,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:41"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:18Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 23,
+      "y": 25
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509244",
+    "sequenceNumber": "44",
+    "type": {
+      "id": "145",
+      "text": "Driving Floating Bank Jump Shot"
+    },
+    "text": "Damian Lillard makes 8-foot two point shot",
+    "awayScore": 8,
+    "homeScore": 13,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:33"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "6606"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:30Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 24,
+      "y": 8
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509245",
+    "sequenceNumber": "45",
+    "type": {
+      "id": "44",
+      "text": "Shooting Foul"
+    },
+    "text": "Tristan da Silva shooting foul",
+    "awayScore": 8,
+    "homeScore": 13,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:33"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4702382"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:16:34Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 22,
+      "y": 8
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509247",
+    "sequenceNumber": "47",
+    "type": {
+      "id": "97",
+      "text": "Free Throw - 1 of 1"
+    },
+    "text": "Damian Lillard makes free throw 1 of 1",
+    "awayScore": 9,
+    "homeScore": 13,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:33"
+    },
+    "scoringPlay": true,
+    "scoreValue": 1,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "6606"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:06Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "+1 Point"
+  },
+  {
+    "id": "40170509248",
+    "sequenceNumber": "48",
+    "type": {
+      "id": "44",
+      "text": "Shooting Foul"
+    },
+    "text": "Giannis Antetokounmpo shooting foul",
+    "awayScore": 9,
+    "homeScore": 13,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:16"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:30Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 21,
+      "y": 12
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509250",
+    "sequenceNumber": "50",
+    "type": {
+      "id": "98",
+      "text": "Free Throw - 1 of 2"
+    },
+    "text": "Cole Anthony makes free throw 1 of 2",
+    "awayScore": 9,
+    "homeScore": 14,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:16"
+    },
+    "scoringPlay": true,
+    "scoreValue": 1,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432809"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:57Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "+1 Point"
+  },
+  {
+    "id": "40170509251",
+    "sequenceNumber": "51",
+    "type": {
+      "id": "584",
+      "text": "Substitution"
+    },
+    "text": "Jonathan Isaac enters the game for Paolo Banchero",
+    "awayScore": 9,
+    "homeScore": 14,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:16"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4065654"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4432573"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:17:59Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Substitution"
+  },
+  {
+    "id": "40170509253",
+    "sequenceNumber": "53",
+    "type": {
+      "id": "99",
+      "text": "Free Throw - 2 of 2"
+    },
+    "text": "Cole Anthony makes free throw 2 of 2",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:16"
+    },
+    "scoringPlay": true,
+    "scoreValue": 1,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432809"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:18:23Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "+1 Point"
+  },
+  {
+    "id": "40170509254",
+    "sequenceNumber": "54",
+    "type": {
+      "id": "44",
+      "text": "Shooting Foul"
+    },
+    "text": "Goga Bitadze shooting foul",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:07"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4348700"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:18:34Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 21,
+      "y": 7
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Foul"
+  },
+  {
+    "id": "40170509256",
+    "sequenceNumber": "56",
+    "type": {
+      "id": "98",
+      "text": "Free Throw - 1 of 2"
+    },
+    "text": "Giannis Antetokounmpo misses free throw 1 of 2",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:07"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:19:09Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "Missed FT"
+  },
+  {
+    "id": "40170509257",
+    "sequenceNumber": "57",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Bucks offensive team rebound",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:07"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "wallclock": "2025-01-11T00:19:09Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509258",
+    "sequenceNumber": "58",
+    "type": {
+      "id": "99",
+      "text": "Free Throw - 2 of 2"
+    },
+    "text": "Giannis Antetokounmpo misses free throw 2 of 2",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:07"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:19:09Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 1,
+    "shortDescription": "Missed FT"
+  },
+  {
+    "id": "40170509259",
+    "sequenceNumber": "59",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Kentavious Caldwell-Pope defensive rebound",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:02"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2581018"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:19:14Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": -214748340,
+      "y": -214748365
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "401705092116",
+    "sequenceNumber": "116",
+    "type": {
+      "id": "62",
+      "text": "Bad Pass\nTurnover"
+    },
+    "text": "Kentavious Caldwell-Pope bad pass (Giannis Antetokounmpo steals)",
+    "awayScore": 9,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "7:00"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2581018"
+        }
+      },
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:19:26Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 49,
+      "y": 7
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Turnover"
+  },
+  {
+    "id": "40170509260",
+    "sequenceNumber": "60",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Taurean Prince makes 26-foot three point jumper (Damian Lillard assists)",
+    "awayScore": 12,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:58"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2990962"
+        }
+      },
+      {
+        "athlete": {
+          "id": "6606"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:19:43Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 14,
+      "y": 23
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509262",
+    "sequenceNumber": "62",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Jonathan Isaac misses 22-foot three point jumper",
+    "awayScore": 12,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:37"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4065654"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:20:03Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 48,
+      "y": 3
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "Missed 3PT"
+  },
+  {
+    "id": "40170509263",
+    "sequenceNumber": "63",
+    "type": {
+      "id": "155",
+      "text": "Defensive Rebound"
+    },
+    "text": "Taurean Prince defensive rebound",
+    "awayScore": 12,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:34"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2990962"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:20:06Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 48,
+      "y": 3
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  },
+  {
+    "id": "40170509264",
+    "sequenceNumber": "64",
+    "type": {
+      "id": "112",
+      "text": "Reverse Layup Shot"
+    },
+    "text": "Giannis Antetokounmpo makes 1-foot two point shot",
+    "awayScore": 14,
+    "homeScore": 15,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:23"
+    },
+    "scoringPlay": true,
+    "scoreValue": 2,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "3032977"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:20:18Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 26,
+      "y": 2
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "+2 Points"
+  },
+  {
+    "id": "40170509265",
+    "sequenceNumber": "65",
+    "type": {
+      "id": "92",
+      "text": "Jump Shot"
+    },
+    "text": "Kentavious Caldwell-Pope makes 25-foot three point jumper (Jonathan Isaac assists)",
+    "awayScore": 14,
+    "homeScore": 18,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "6:01"
+    },
+    "scoringPlay": true,
+    "scoreValue": 3,
+    "team": {
+      "id": "19"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "2581018"
+        }
+      },
+      {
+        "athlete": {
+          "id": "4065654"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:20:39Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 32,
+      "y": 25
+    },
+    "pointsAttempted": 3,
+    "shortDescription": "+3 Points"
+  },
+  {
+    "id": "40170509267",
+    "sequenceNumber": "67",
+    "type": {
+      "id": "128",
+      "text": "Driving Finger Roll Layup"
+    },
+    "text": "Damian Lillard misses two point shot",
+    "awayScore": 14,
+    "homeScore": 18,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "5:51"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "6606"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:20:49Z",
+    "shootingPlay": true,
+    "coordinate": {
+      "x": 26,
+      "y": 2
+    },
+    "pointsAttempted": 2,
+    "shortDescription": "Missed FG"
+  },
+  {
+    "id": "40170509268",
+    "sequenceNumber": "68",
+    "type": {
+      "id": "156",
+      "text": "Offensive Rebound"
+    },
+    "text": "Andre Jackson Jr. offensive rebound",
+    "awayScore": 14,
+    "homeScore": 18,
+    "period": {
+      "number": 1,
+      "displayValue": "1st Quarter"
+    },
+    "clock": {
+      "displayValue": "5:49"
+    },
+    "scoringPlay": false,
+    "scoreValue": 0,
+    "team": {
+      "id": "15"
+    },
+    "participants": [
+      {
+        "athlete": {
+          "id": "4432190"
+        }
+      }
+    ],
+    "wallclock": "2025-01-11T00:20:51Z",
+    "shootingPlay": false,
+    "coordinate": {
+      "x": 26,
+      "y": 2
+    },
+    "pointsAttempted": 0,
+    "shortDescription": "Rebound"
+  }
+]

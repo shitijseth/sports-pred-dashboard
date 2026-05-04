@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>NBA XGBoost Model Report</title>
+<script src="https://cdn.jsdelivr.net/npm/chart.js@4"></script>
+<style>
+  :root {
+    --bg: #0f1117; --card: #1a1d27; --border: #2a2d3e;
+    --text: #e2e8f0; --muted: #94a3b8; --accent: #3b82f6;
+    --green: #22c55e; --orange: #f97316; --purple: #a855f7;
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body { background: var(--bg); color: var(--text); font-family: 'Segoe UI', system-ui, sans-serif; padding: 24px; }
+  h1 { font-size: 1.8rem; font-weight: 700; margin-bottom: 4px; }
+  .subtitle { color: var(--muted); font-size: 0.9rem; margin-bottom: 28px; }
+  .grid-2 { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+  .grid-3 { display: grid; grid-template-columns: 1fr 1fr 1fr; gap: 16px; margin-bottom: 20px; }
+  .grid-4 { display: grid; grid-template-columns: repeat(4, 1fr); gap: 16px; margin-bottom: 20px; }
+  .card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; }
+  .card h2 { font-size: 0.75rem; text-transform: uppercase; letter-spacing: .08em; color: var(--muted); margin-bottom: 10px; }
+  .big-num { font-size: 2.2rem; font-weight: 700; line-height: 1; }
+  .big-num.good { color: var(--green); }
+  .big-num.warn { color: var(--orange); }
+  .big-num.accent { color: var(--accent); }
+  .big-num.purple { color: var(--purple); }
+  .sub { font-size: 0.78rem; color: var(--muted); margin-top: 4px; }
+  .chart-card { background: var(--card); border: 1px solid var(--border); border-radius: 12px; padding: 20px; margin-bottom: 20px; }
+  .chart-card h2 { font-size: 1rem; font-weight: 600; margin-bottom: 16px; }
+  .chart-wrap { position: relative; }
+  table { width: 100%; border-collapse: collapse; font-size: 0.85rem; }
+  th { text-align: left; padding: 8px 12px; color: var(--muted); font-weight: 600; font-size: 0.75rem; text-transform: uppercase; border-bottom: 1px solid var(--border); }
+  td { padding: 8px 12px; border-bottom: 1px solid var(--border); }
+  tr:last-child td { border-bottom: none; }
+  .badge { display: inline-block; padding: 2px 8px; border-radius: 99px; font-size: 0.75rem; font-weight: 600; }
+  .badge-blue { background: #1e3a5f; color: #60a5fa; }
+  .badge-green { background: #14532d; color: #4ade80; }
+  .tag { display: inline-block; background: #1e293b; border: 1px solid var(--border); border-radius: 6px; padding: 2px 8px; font-size: 0.75rem; margin: 2px; }
+  section { margin-bottom: 28px; }
+  section > h2 { font-size: 1.1rem; font-weight: 600; margin-bottom: 14px; color: var(--text); border-left: 3px solid var(--accent); padding-left: 10px; }
+  @media (max-width: 900px) { .grid-4 { grid-template-columns: 1fr 1fr; } .grid-3 { grid-template-columns: 1fr; } .grid-2 { grid-template-columns: 1fr; } }
+</style>
+</head>
+<body>
+
+<h1>NBA XGBoost Score Prediction — Model Report</h1>
+<p class="subtitle">Trained 2026-03-21 23:24:19 UTC &nbsp;·&nbsp;
+  279,211 train rows &nbsp;·&nbsp; 69,878 test rows &nbsp;·&nbsp;
+  3,697 games &nbsp;·&nbsp; Training time: 905s</p>
+
+<!-- ── KPI Cards ── -->
+<section>
+  <h2>Overall Test-Set Performance</h2>
+  <div class="grid-4">
+    <div class="card">
+      <h2>Home MAE</h2>
+      <div class="big-num warn">6.99 pts</div>
+      <div class="sub">Avg absolute error on final home score</div>
+    </div>
+    <div class="card">
+      <h2>Away MAE</h2>
+      <div class="big-num warn">6.65 pts</div>
+      <div class="sub">Avg absolute error on final away score</div>
+    </div>
+    <div class="card">
+      <h2>Home R²</h2>
+      <div class="big-num accent">0.510</div>
+      <div class="sub">Variance explained (home)</div>
+    </div>
+    <div class="card">
+      <h2>Away R²</h2>
+      <div class="big-num accent">0.496</div>
+      <div class="sub">Variance explained (away)</div>
+    </div>
+    <div class="card">
+      <h2>Home Within ±5 pts</h2>
+      <div class="big-num good">45.3%</div>
+      <div class="sub">Predictions landing within 5 pts</div>
+    </div>
+    <div class="card">
+      <h2>Away Within ±5 pts</h2>
+      <div class="big-num good">48.2%</div>
+      <div class="sub">Predictions landing within 5 pts</div>
+    </div>
+    <div class="card">
+      <h2>Home Within ±10 pts</h2>
+      <div class="big-num good">74.7%</div>
+      <div class="sub">Predictions landing within 10 pts</div>
+    </div>
+    <div class="card">
+      <h2>Away Within ±10 pts</h2>
+      <div class="big-num good">77.1%</div>
+      <div class="sub">Predictions landing within 10 pts</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── Baseline Comparison ── -->
+<section>
+  <h2>Baseline Comparison (vs. predicting the mean)</h2>
+  <div class="grid-4">
+    <div class="card">
+      <h2>Home Baseline MAE</h2>
+      <div class="big-num">10.41 pts</div>
+      <div class="sub">Naive mean-prediction error</div>
+    </div>
+    <div class="card">
+      <h2>Away Baseline MAE</h2>
+      <div class="big-num">9.75 pts</div>
+      <div class="sub">Naive mean-prediction error</div>
+    </div>
+    <div class="card">
+      <h2>Home Improvement</h2>
+      <div class="big-num purple">+32.9%</div>
+      <div class="sub">MAE reduction vs. baseline</div>
+    </div>
+    <div class="card">
+      <h2>Away Improvement</h2>
+      <div class="big-num purple">+31.8%</div>
+      <div class="sub">MAE reduction vs. baseline</div>
+    </div>
+  </div>
+</section>
+
+<!-- ── RMSE comparison bar ── -->
+<section>
+  <h2>Home vs Away — Full Metrics</h2>
+  <div class="chart-card">
+    <h2>MAE / RMSE Comparison</h2>
+    <div class="chart-wrap" style="height:220px">
+      <canvas id="maermseChart"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ── Accuracy by Quarter ── -->
+<section>
+  <h2>Accuracy by Game Progress</h2>
+  <div class="chart-card">
+    <h2>MAE per Quarter (Home vs Away)</h2>
+    <div class="chart-wrap" style="height:260px">
+      <canvas id="quarterChart"></canvas>
+    </div>
+  </div>
+  <div class="chart-card">
+    <h2>Sample Counts per Quarter</h2>
+    <div class="chart-wrap" style="height:180px">
+      <canvas id="quarterCountChart"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ── Feature Importance ── -->
+<section>
+  <h2>Feature Importances (XGBoost Gain, all 29 selected features)</h2>
+  <div class="chart-card">
+    <div class="chart-wrap" style="height:812px">
+      <canvas id="importanceChart"></canvas>
+    </div>
+  </div>
+</section>
+
+<!-- ── Feature Selection ── -->
+<section>
+  <h2>Feature Selection Pipeline</h2>
+  <div class="grid-3">
+    <div class="card">
+      <h2>Raw Features</h2>
+      <div class="big-num accent">41</div>
+      <div class="sub">41 hand-crafted features</div>
+    </div>
+    <div class="card">
+      <h2>After Correlation Filter</h2>
+      <div class="big-num accent">29</div>
+      <div class="sub">r &gt; 0.95 threshold</div>
+    </div>
+    <div class="card">
+      <h2>After Importance Filter</h2>
+      <div class="big-num accent">20</div>
+      <div class="sub">XGB gain ≥ 1% of top feature</div>
+    </div>
+  </div>
+  <div class="card">
+    <h2>Selected Features</h2>
+    <div style="margin-top:8px"><span class="tag">elapsed_sec</span><span class="tag">score_diff</span><span class="tag">current_pace</span><span class="tag">home_pace</span><span class="tag">away_pace</span><span class="tag">q1_total_pts</span><span class="tag">q2_total_pts</span><span class="tag">q3_total_pts</span><span class="tag">pace_delta</span><span class="tag">pts_last_5min</span><span class="tag">home_team_idx</span><span class="tag">away_team_idx</span><span class="tag">home_avg_scored</span><span class="tag">home_avg_allowed</span><span class="tag">away_avg_scored</span><span class="tag">away_avg_allowed</span><span class="tag">expected_total</span><span class="tag">expected_diff</span><span class="tag">season_idx</span><span class="tag">month</span></div>
+    <div style="margin-top:12px"><span style="color:var(--muted);font-size:0.8rem">Dropped (high correlation): </span>
+    <span class="tag" style="opacity:.5">current_away</span><span class="tag" style="opacity:.5">current_home</span><span class="tag" style="opacity:.5">current_total</span><span class="tag" style="opacity:.5">elapsed_min</span><span class="tag" style="opacity:.5">game_progress</span><span class="tag" style="opacity:.5">is_second_half</span><span class="tag" style="opacity:.5">pace_vs_avg</span><span class="tag" style="opacity:.5">q1_away_pts</span><span class="tag" style="opacity:.5">q1_home_pts</span><span class="tag" style="opacity:.5">quarter</span><span class="tag" style="opacity:.5">quarter_progress</span><span class="tag" style="opacity:.5">remaining_sec</span></div>
+  </div>
+</section>
+
+<!-- ── Hyperparameter Search ── -->
+<section>
+  <h2>Hyperparameter Search</h2>
+  <div class="grid-2">
+    <div class="card">
+      <h2>Home Model — Best Params</h2>
+      <div class="sub" style="margin-bottom:8px">CV MAE: <strong>6.73 pts</strong> (GroupKFold-3, 40 iterations)</div>
+      <table>
+        <tr><td>colsample_bytree</td><td><span class='badge badge-blue'>0.8</span></td></tr><tr><td>gamma</td><td><span class='badge badge-blue'>0.3</span></td></tr><tr><td>learning_rate</td><td><span class='badge badge-blue'>0.03</span></td></tr><tr><td>max_depth</td><td><span class='badge badge-blue'>5</span></td></tr><tr><td>min_child_weight</td><td><span class='badge badge-blue'>10</span></td></tr><tr><td>n_estimators</td><td><span class='badge badge-blue'>150</span></td></tr><tr><td>subsample</td><td><span class='badge badge-blue'>0.7</span></td></tr>
+      </table>
+    </div>
+    <div class="card">
+      <h2>Away Model — Best Params</h2>
+      <div class="sub" style="margin-bottom:8px">CV MAE: <strong>6.94 pts</strong> (GroupKFold-3, 40 iterations)</div>
+      <table>
+        <tr><td>colsample_bytree</td><td><span class='badge badge-green'>0.8</span></td></tr><tr><td>gamma</td><td><span class='badge badge-green'>0.3</span></td></tr><tr><td>learning_rate</td><td><span class='badge badge-green'>0.03</span></td></tr><tr><td>max_depth</td><td><span class='badge badge-green'>5</span></td></tr><tr><td>min_child_weight</td><td><span class='badge badge-green'>3</span></td></tr><tr><td>n_estimators</td><td><span class='badge badge-green'>150</span></td></tr><tr><td>subsample</td><td><span class='badge badge-green'>0.9</span></td></tr>
+      </table>
+    </div>
+  </div>
+</section>
+
+<script>
+const chartDefaults = {
+  color: '#94a3b8',
+  plugins: { legend: { labels: { color: '#94a3b8' } } },
+  scales: {
+    x: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' } },
+    y: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' } },
+  }
+};
+
+// MAE/RMSE comparison
+new Chart(document.getElementById('maermseChart'), {
+  type: 'bar',
+  data: {
+    labels: ['MAE', 'RMSE'],
+    datasets: [
+      { label: 'Home', data: [6.9892, 8.9901], backgroundColor: '#3b82f6', borderRadius: 6 },
+      { label: 'Away', data: [6.6523, 8.6439], backgroundColor: '#a855f7', borderRadius: 6 },
+    ]
+  },
+  options: {
+    ...chartDefaults,
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8' } } },
+    scales: {
+      x: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' } },
+      y: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' }, title: { display: true, text: 'Points', color: '#94a3b8' } },
+    }
+  }
+});
+
+// Per-quarter MAE
+new Chart(document.getElementById('quarterChart'), {
+  type: 'bar',
+  data: {
+    labels: ["Q1 (0-25%)", "Q2 (25-50%)", "Q3 (50-75%)", "Q4 (75-100%)"],
+    datasets: [
+      { label: 'Home MAE', data: [9.2742, 7.9862, 6.475, 4.3707], backgroundColor: '#3b82f6', borderRadius: 6 },
+      { label: 'Away MAE', data: [8.9131, 7.6772, 6.1235, 4.0433], backgroundColor: '#a855f7', borderRadius: 6 },
+    ]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8' } } },
+    scales: {
+      x: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' } },
+      y: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' },
+            title: { display: true, text: 'MAE (pts)', color: '#94a3b8' } },
+    }
+  }
+});
+
+// Quarter sample counts
+new Chart(document.getElementById('quarterCountChart'), {
+  type: 'bar',
+  data: {
+    labels: ["Q1 (0-25%)", "Q2 (25-50%)", "Q3 (50-75%)", "Q4 (75-100%)"],
+    datasets: [{ label: 'Test rows', data: [16598, 17760, 17760, 17760], backgroundColor: '#22c55e', borderRadius: 6 }]
+  },
+  options: {
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8' } } },
+    scales: {
+      x: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' } },
+      y: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' } },
+    }
+  }
+});
+
+// Feature importance (horizontal bar)
+new Chart(document.getElementById('importanceChart'), {
+  type: 'bar',
+  data: {
+    labels: ["home_pace", "elapsed_sec", "home_avg_scored", "current_pace", "score_diff", "away_avg_allowed", "expected_diff", "q1_total_pts", "expected_total", "pace_delta", "q3_total_pts", "q2_total_pts", "away_team_idx", "away_pace", "season_idx", "pts_last_5min", "month", "home_team_idx", "away_avg_scored", "home_avg_allowed", "home_pct", "abs_score_diff", "sec_in_quarter", "is_tied", "pts_last_30s", "pts_last_2min", "home_pts_last_2min", "away_pts_last_2min", "momentum_diff"],
+    datasets: [{ label: 'Gain (%)', data: [39.637, 12.03, 7.694, 6.928, 4.062, 3.746, 3.482, 3.381, 3.106, 1.971, 1.862, 1.74, 1.475, 1.43, 1.334, 1.304, 1.157, 1.131, 1.084, 0.896, 0.276, 0.275, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0, 0.0], backgroundColor: '#f97316', borderRadius: 4 }]
+  },
+  options: {
+    indexAxis: 'y',
+    responsive: true, maintainAspectRatio: false,
+    plugins: { legend: { labels: { color: '#94a3b8' } } },
+    scales: {
+      x: { ticks: { color: '#94a3b8' }, grid: { color: '#2a2d3e' },
+            title: { display: true, text: 'Gain (%)', color: '#94a3b8' } },
+      y: { ticks: { color: '#94a3b8', font: { size: 11 } }, grid: { color: '#2a2d3e' } },
+    }
+  }
+});
+</script>
+</body>
+</html>
